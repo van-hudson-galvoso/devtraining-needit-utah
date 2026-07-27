@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="f75a374a97d6471004103b90f053afe1" extends="task" label="NedIt_2" max_length="40" name="x_58872_needit_nedit_2" type="collection"/>
+</database>
